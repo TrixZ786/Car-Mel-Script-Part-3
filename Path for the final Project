@@ -1,0 +1,8 @@
+proc createPath() //create's a path
+
+{
+	global float $speed;
+	file -i "VehDemoPath.ma"; //this loads the motionpath into the scene
+	float $curvelength=`arclen path`;
+	$speed=$curvelength/(3.1416); //this sets the speed over the curvelength (pi)
+}
